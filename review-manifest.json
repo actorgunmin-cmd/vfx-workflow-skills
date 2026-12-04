@@ -6,10 +6,12 @@
   "reels_tab_count": 14,
   "reels_extra_posts": 0,
   "scope": "계정 피드 33개와 릴스 탭 14개. 릴스는 대표 재생 화면을 검토했으며 모든 프레임/음성의 전체 전사는 하지 않았다. 캐러셀은 마지막 슬라이드까지 열람했다. 댓글은 화면에 로드된 일부만 참고했다. 스토리·삭제/비공개 게시물·유료 강의·연결된 다른 계정 전체는 포함하지 않는다.",
-  "provenance": "공개 기능에서 독립 재구성한 26개와 사용자 요청 추가 4개, 총 30개 지침 스킬. 원본 SKILL.md/내부 코드의 추출본이 아니다.",
+  "provenance": "공개 기능에서 독립 재구성한 26개, 사용자 요청 추가 4개, 사용자 제작 기록에서 정리한 3개, 총 33개 지침 스킬. 원본 SKILL.md/내부 코드의 추출본이 아니다.",
   "runtime_validation": "구조·보조 스크립트의 합성 데이터 테스트를 검증했다. 실제 촬영 영상 전체 실행, COLMAP/Blender/AE/FFmpeg 렌더와 GPU 매팅·생성은 미검증이다.",
   "public_post_skill_count": 26,
   "user_requested_skill_count": 4,
+  "user_project_skill_count": 3,
+  "catalog_updated": "2026-12-04",
   "additions": [
     {
       "name": "vfx-ai-source-match",
@@ -26,6 +28,18 @@
     {
       "name": "vfx-original-restore",
       "origin": "user-request; independently designed from official technical documentation"
+    },
+    {
+      "name": "vfx-papercraft-set-3d",
+      "origin": "user-project; written from the production record of the user (flareu-bg3d, flareu-lut-logc)"
+    },
+    {
+      "name": "vfx-performer-shadow",
+      "origin": "user-project; written from the production record of the user (flareu-bg3d, flareu-lut-logc)"
+    },
+    {
+      "name": "vfx-greenscreen-cg-integrate",
+      "origin": "user-project; written from the production record of the user (flareu-bg3d, flareu-lut-logc)"
     }
   ],
   "posts": [

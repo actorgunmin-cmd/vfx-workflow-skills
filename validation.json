@@ -1,7 +1,8 @@
 {
-  "skill_count": 30,
+  "skill_count": 33,
   "public_post_skills": 26,
   "user_requested_skills": 4,
+  "user_project_skills": 3,
   "structures": [
     {
       "name": "colmap-vfx",
@@ -52,6 +53,10 @@
       "structure": "passed"
     },
     {
+      "name": "vfx-greenscreen-cg-integrate",
+      "structure": "passed"
+    },
+    {
       "name": "vfx-keying-despill",
       "structure": "passed"
     },
@@ -80,7 +85,15 @@
       "structure": "passed"
     },
     {
+      "name": "vfx-papercraft-set-3d",
+      "structure": "passed"
+    },
+    {
       "name": "vfx-performance-transfer",
+      "structure": "passed"
+    },
+    {
+      "name": "vfx-performer-shadow",
       "structure": "passed"
     },
     {
@@ -140,8 +153,8 @@
   "status": "passed",
   "render_engines_tested": false,
   "test_environment": {
-    "python": "3.9.6",
-    "numpy": "2.0.2",
+    "python": "3.12.16",
+    "numpy": "1.26.4",
     "opencv": "4.11.0"
   },
   "limits": [
@@ -149,6 +162,7 @@
     "No production plate or end-to-end COLMAP/Blender/AE/FFmpeg/model execution was tested.",
     "MatAnyone/MatAnyone 2 GPU inference was not run; alpha QC does not measure ground-truth quality.",
     "Alignment/color/compositing helpers tested on synthetic stills, not a production video sequence.",
-    "Workflow instructions require installed tools/models or connected services."
+    "Workflow instructions require installed tools/models or connected services.",
+    "The three production-record skills (31-33) describe a Blender/After Effects pipeline whose scripts are in the public flareu-bg3d repository; that pipeline was not re-run for this package."
   ]
 }
